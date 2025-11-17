@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "installCommand": "npm install",
+  "outputDirectory": ".vercel/output",
+  "regions": ["iad1"],
+  "github": {
+    "silent": false,
+    "deployments": {
+      "enabled": true
+    }
+  }
+}
